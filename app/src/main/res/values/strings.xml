@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">form</string>
+
+    <string-array name="frutas">
+        <item>Selecciona tu fruta favorita</item>
+        <item>Manzana</item>
+        <item>Banano</item>
+        <item>Fresa</item>
+        <item>Mango</item>
+        <item>Piña</item>
+        <item>Uva</item>
+    </string-array>
+
+</resources>
